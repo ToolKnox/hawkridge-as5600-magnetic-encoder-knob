@@ -73,6 +73,7 @@ Original design, firmware and photos: Scott Bezek, AS5600Knob (https://github.co
 ## Bill of Material and build guide (PDF)
 
 - **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-as5600-magnetic-encoder-knob/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=as5600-magnetic-encoder-knob)
 - [Bill of Material (PDF)](docs/AS5600%20Magnetic%20Encoder%20Knob%20with%20ESP32%20T-Display%20-%20remix%20of%20AS5600Knob%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/AS5600%20Magnetic%20Encoder%20Knob%20with%20ESP32%20T-Display%20-%20remix%20of%20AS5600Knob%20-%20Build%20Guide.pdf)
 
